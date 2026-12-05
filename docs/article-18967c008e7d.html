@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Math Puzzle: Herding cats</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        if (saved === "dark") document.documentElement.dataset.theme = "dark";
+      } catch (e) {}
+    })();
+  </script>
+  
+    <header class="masthead-simple">
+      <a class="brand-small" href="index.html">MERIDIAN</a>
+      <nav>
+        
+        <button class="btn night-toggle" id="nightToggle" type="button">Night</button>
+      </nav>
+    </header>
+  
+  <main>
+    
+  <div class="article-layout">
+  <aside class="article-nav">
+    <a class="side-link home" href="index.html">&larr; All stories</a>
+
+    <span class="side-heading">Topics</span>
+    
+      <a class="side-link" href="index.html?topic=world">World</a>
+    
+      <a class="side-link" href="index.html?topic=us-politics">US Politics</a>
+    
+      <a class="side-link" href="index.html?topic=international-relations">International Relations</a>
+    
+      <a class="side-link" href="index.html?topic=eu-politics">EU Politics</a>
+    
+      <a class="side-link" href="index.html?topic=asia">Asia</a>
+    
+      <a class="side-link" href="index.html?topic=turkey">Turkey</a>
+    
+      <a class="side-link" href="index.html?topic=business">Business</a>
+    
+      <a class="side-link" href="index.html?topic=finance">Finance</a>
+    
+      <a class="side-link" href="index.html?topic=tech">Tech</a>
+    
+      <a class="side-link" href="index.html?topic=science">Science</a>
+    
+      <a class="side-link" href="index.html?topic=climate">Climate</a>
+    
+      <a class="side-link" href="index.html?topic=sports">Sports</a>
+    
+
+    <span class="side-heading">Bias lens</span>
+    
+      <a class="side-link bias-link" href="index.html?bias=left">
+        <span class="bias-dot" style="background:#4a6fa5"></span>L &middot; Left
+      </a>
+    
+      <a class="side-link bias-link" href="index.html?bias=lean-left">
+        <span class="bias-dot" style="background:#7c9cc4"></span>LL &middot; Lean left
+      </a>
+    
+      <a class="side-link bias-link" href="index.html?bias=center">
+        <span class="bias-dot" style="background:#8a8a85"></span>C &middot; Center
+      </a>
+    
+      <a class="side-link bias-link" href="index.html?bias=lean-right">
+        <span class="bias-dot" style="background:#c17a6c"></span>LR &middot; Lean right
+      </a>
+    
+      <a class="side-link bias-link" href="index.html?bias=right">
+        <span class="bias-dot" style="background:#a94436"></span>R &middot; Right
+      </a>
+    
+  </aside>
+
+  <article class="reader">
+    <a class="back" href="index.html">&larr; Back to feed</a>
+    <div class="river-meta">
+      <span class="bias-pill center">center</span>
+      <span class="outlet-name">Scientific American</span>
+    </div>
+    <h1>Math Puzzle: Herding cats</h1>
+    <p class="hint">2026-12-05 05:00</p>
+
+    
+      <div class="hero-thumb">
+        <img src="https://static.scientificamerican.com/dam/m/3120f8540987c47a/original/cat-on-lattice-fence.jpg?m=1741722864.992&w=1200" alt="" onerror="this.parentElement.remove()">
+      </div>
+    
+
+    
+      <div class="body">
+        <p>On supporting science journalism</p><p>If you're enjoying this article, consider supporting our award-winning journalism by subscribing. By purchasing a subscription you are helping to ensure the future of impactful stories about the discoveries and ideas shaping our world today.</p><p>A family has five cats. They weigh the cats on a scale two at a time in every possible pair. That’s 10 readings. The resulting weights are: 17, 18, 19, 20, 21, 22, 23, 24, 25 and 27 pounds. What do each of the five cats weigh?</p><p>The cats weigh 8, 9, 10, 12 and 15 pounds. Label the cats’ weights from lightest to heaviest (allowing for possible ties) as a £ b£ c £ d £ e. Because every pair of cats gets weighed once, each individual cat gets weighed four times. (For example, cat A gets weighed with cats B, C, D and E.) So the sum of all of the readings equals four times the sum of the cats’ weights:</p><p>17 + 18 + 19 + 20 + 21 + 22 + 23 + 24 + 25 + 27 = 4 × (a + b + c + d + e).</p><p>The left-hand side sums to 216. Dividing this by 4 yields a + b + c + d + e = 54.</p><p>The smallest reading, 17, must be the combined weight of the two lightest cats (a + b), while the largest reading of 27 must be from the two heaviest cats (d + e). Plugging these into our equation gives 17 + c + 27 = 54, suggesting c = 10.</p><p>The second-smallest reading of 18 must come from cats A and C (any other pair will produce a weight at least as large), while the second-largest reading comes from cats C and E. So a + c = 18 and c + e = 25. Plugging in c = 10 gives a = 8 and e = 15.</p><p>Now we plug our values for a and e back into the smallest and largest readings: 8 + b = 17 and d + 15 = 27, which yields b = 9 and d = 12.</p><p>Fun fact: Given the pairwise weights of any number of cats, you can always deduce their individual weights unless the number of cats is a power of 2 (2, 4, 8, 16, ...). For example, when weighed in pairs, four cats weighing 8, 11, 13 and 14 lb yield identical measurements to four cats weighing 9, 10, 12 and 15 lb.</p><p>We’d love to hear from you! E-mail us at games@sciam.com to share your experience. If you can't see the puzzle answer reveal above, visit this page in a web browser.</p>
+      </div>
+    
+
+    
+  </article>
+
+  <aside class="related-col">
+    <span class="side-heading">More stories</span>
+    
+      <p class="hint">No related stories right now.</p>
+    
+  </aside>
+  </div>
+
+  </main>
+  <script>
+    (function () {
+      var btn = document.getElementById("nightToggle");
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        var root = document.documentElement;
+        var isDark = root.dataset.theme === "dark";
+        root.dataset.theme = isDark ? "light" : "dark";
+        try { localStorage.setItem("theme", isDark ? "light" : "dark"); } catch (e) {}
+      });
+    })();
+  </script>
+  <script src="static/filter.js"></script>
+</body>
+</html>
